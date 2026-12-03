@@ -1,16 +1,82 @@
 # Finnhub Earnings Data
-Generated: 2026-12-02 06:00 UTC
-Pre-earnings window:  2026-12-02 to 2026-12-07
-Post-earnings window: 2026-11-29 to 2026-12-02
+Generated: 2026-12-03 06:00 UTC
+Pre-earnings window:  2026-12-03 to 2026-12-08
+Post-earnings window: 2026-11-30 to 2026-12-03
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
+
+## SAIL — SailPoint, Inc.
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-08
+- **Report timing:** BMO (before open)
+- **Sector:** Technology
+- **Market cap:** $13.3bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     0.0827
+- Revenue estimate: 334925241
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 26
+- Hold:           7
+- Sell/Strong sell: 1
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q2: actual 0.09 vs est 0.0812 (10.84%)
+- 2027 Q1: actual 0.05 vs est 0.0451 (10.86%)
+- 2026 Q4: actual 0.08 vs est 0.0811 (-1.36%)
+- 2026 Q3: actual 0.08 vs est 0.0606 (32.01%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 20.13%
+- EPS growth YoY (TTM):     unavailable%
+- 52-week high:             24.41
+- 52-week low:              10.3
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
+
+## SNPS — Synopsys, Inc.
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-08
+- **Report timing:** AMC (after close)
+- **Sector:** Technology
+- **Market cap:** $81.9bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     4.2059
+- Revenue estimate: 2609825611
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 29
+- Hold:           2
+- Sell/Strong sell: 0
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q3: actual 3.91 vs est 3.7394 (4.56%)
+- 2026 Q2: actual 3.35 vs est 3.2167 (4.14%)
+- 2026 Q1: actual 3.77 vs est 3.6279 (3.92%)
+- 2025 Q4: actual 2.9 vs est 2.8331 (2.36%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 46.33%
+- EPS growth YoY (TTM):     -55.62%
+- 52-week high:             539.48
+- 52-week low:              362.55
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
 
 ## DOCU — Docusign, Inc.
 - **Mode:** PRE-EARNINGS
 - **Report date:** 2026-12-03
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $14.5bn
+- **Market cap:** $15.2bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.2009
@@ -76,7 +142,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-03
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $23.7bn
+- **Market cap:** $24.2bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.1903
@@ -104,49 +170,18 @@ Source: Finnhub.io
 
 ---
 
-## SNOW — Snowflake Inc.
-- **Mode:** PRE-EARNINGS
-- **Report date:** 2026-12-03
-- **Report timing:** AMC (after close)
-- **Sector:** Technology
-- **Market cap:** $105.7bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     0.6087
-- Revenue estimate: 1685817056
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 50
-- Hold:           6
-- Sell/Strong sell: 1
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2027 Q2: actual 0.62 vs est 0.4552 (36.2%)
-- 2027 Q1: actual 0.39 vs est 0.3246 (20.15%)
-- 2026 Q4: actual 0.32 vs est 0.2768 (15.61%)
-- 2026 Q3: actual 0.35 vs est 0.3164 (10.62%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 32.04%
-- EPS growth YoY (TTM):     unavailable%
-- 52-week high:             384.56
-- 52-week low:              118.3
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
 ## CRM — Salesforce, Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-02
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $160.1bn
+- **Market cap:** $158.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.4723
 - Revenue estimate: 11579922195
+- EPS actual:      4.14
+- Revenue actual:  11630000000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 41
@@ -155,10 +190,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q3: actual 4.14 vs est 3.4723 (19.23%)
 - 2027 Q2: actual 5.9 vs est 3.3065 (78.44%)
 - 2027 Q1: actual 3.88 vs est 3.1482 (23.25%)
 - 2026 Q4: actual 3.81 vs est 3.0752 (23.89%)
-- 2026 Q3: actual 3.25 vs est 2.8867 (12.59%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 11.23%
@@ -170,16 +205,53 @@ Source: Finnhub.io
 
 ---
 
+## DCI — Donaldson Company, Inc.
+- **Mode:** POST-EARNINGS
+- **Report date:** 2026-12-02
+- **Report timing:** BMO (before open)
+- **Sector:** Industrials
+- **Market cap:** $10.5bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     0.984
+- Revenue estimate: 1025972140
+- EPS actual:      1.07
+- Revenue actual:  1028700000
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 5
+- Hold:           7
+- Sell/Strong sell: 0
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q1: actual 1.07 vs est 0.984 (8.74%)
+- 2026 Q4: actual 1.15 vs est 1.1384 (1.02%)
+- 2026 Q3: actual 1.06 vs est 1.0576 (0.23%)
+- 2026 Q2: actual 0.83 vs est 0.8975 (-7.52%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 5.28%
+- EPS growth YoY (TTM):     26.12%
+- 52-week high:             112.84
+- 52-week low:              79.605
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
+
 ## NTSK — Netskope, Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-02
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $11.3bn
+- **Market cap:** $11.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     -0.0349
 - Revenue estimate: 232847354
+- EPS actual:      -0.01
+- Revenue actual:  233350000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 22
@@ -188,10 +260,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q3: actual -0.01 vs est -0.0349 (71.35%)
 - 2027 Q2: actual -0.03 vs est -0.0688 (56.4%)
 - 2026 Q1: actual -0.06 vs est unavailable
 - 2027 Q1: actual -0.06 vs est -0.0714 (15.97%)
-- 2025 Q4: actual -0.04 vs est unavailable
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): unavailable%
@@ -203,12 +275,47 @@ Source: Finnhub.io
 
 ---
 
+## SNOW — Snowflake Inc.
+- **Mode:** POST-EARNINGS
+- **Report date:** 2026-12-02
+- **Report timing:** AMC (after close)
+- **Sector:** Technology
+- **Market cap:** $105.4bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     0.6087
+- Revenue estimate: 1685817056
+- EPS actual:      0.57
+- Revenue actual:  1735380000
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 50
+- Hold:           6
+- Sell/Strong sell: 1
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q3: actual 0.57 vs est 0.6087 (-6.36%)
+- 2027 Q2: actual 0.62 vs est 0.4552 (36.2%)
+- 2027 Q1: actual 0.39 vs est 0.3246 (20.15%)
+- 2026 Q4: actual 0.32 vs est 0.2768 (15.61%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 32.04%
+- EPS growth YoY (TTM):     unavailable%
+- 52-week high:             384.56
+- 52-week low:              118.3
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
+
 ## MDB — MongoDB, Inc.
 - **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-01
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $27.1bn
+- **Market cap:** $21.8bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.6273
@@ -229,7 +336,7 @@ Source: Finnhub.io
 - 2026 Q4: actual 1.65 vs est 1.4645 (12.67%)
 
 ### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 25.45%
+- Revenue growth YoY (TTM): 26.72%
 - EPS growth YoY (TTM):     unavailable%
 - 52-week high:             473.1
 - 52-week low:              215.68
@@ -243,7 +350,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-01
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $134.9bn
+- **Market cap:** $135.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.1133
@@ -264,8 +371,8 @@ Source: Finnhub.io
 - 2026 Q4: actual 0.8 vs est 0.8033 (-0.41%)
 
 ### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 30.62%
-- EPS growth YoY (TTM):     unavailable%
+- Revenue growth YoY (TTM): 35.13%
+- EPS growth YoY (TTM):     -44.74%
 - 52-week high:             329.88
 - 52-week low:              70.685
 - Short ratio:              unavailable
@@ -278,7 +385,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-01
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $35.3bn
+- **Market cap:** $32.9bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     2.6603
@@ -313,7 +420,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-01
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $36.1bn
+- **Market cap:** $36.8bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.9528
@@ -334,8 +441,8 @@ Source: Finnhub.io
 - 2026 Q4: actual 0.9 vs est 0.8635 (4.23%)
 
 ### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 11.22%
-- EPS growth YoY (TTM):     79.18%
+- Revenue growth YoY (TTM): 11.44%
+- EPS growth YoY (TTM):     94.57%
 - 52-week high:             235
 - 52-week low:              62.66
 - Short ratio:              unavailable
@@ -348,7 +455,7 @@ Source: Finnhub.io
 - **Report date:** 2026-11-30
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $20.9bn
+- **Market cap:** $21.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.0838
