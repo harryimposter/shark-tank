@@ -1,7 +1,7 @@
 # Finnhub Earnings Data
-Generated: 2026-12-07 06:00 UTC
-Pre-earnings window:  2026-12-07 to 2026-12-12
-Post-earnings window: 2026-12-04 to 2026-12-07
+Generated: 2026-12-08 06:00 UTC
+Pre-earnings window:  2026-12-08 to 2026-12-13
+Post-earnings window: 2026-12-05 to 2026-12-08
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
 
@@ -10,7 +10,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-10
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $39.4bn
+- **Market cap:** $38.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     2.1299
@@ -43,7 +43,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $85.1bn
+- **Market cap:** $83.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     6.4551
@@ -76,7 +76,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $1514.1bn
+- **Market cap:** $1480.9bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.8908
@@ -105,15 +105,17 @@ Source: Finnhub.io
 ---
 
 ## SAIL — SailPoint, Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-08
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $15.0bn
+- **Market cap:** $13.5bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.0827
 - Revenue estimate: 334925241
+- EPS actual:      0.08
+- Revenue actual:  328550000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 26
@@ -122,10 +124,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q3: actual 0.08 vs est 0.0827 (-3.26%)
 - 2027 Q2: actual 0.09 vs est 0.0812 (10.84%)
 - 2027 Q1: actual 0.05 vs est 0.0451 (10.86%)
 - 2026 Q4: actual 0.08 vs est 0.0811 (-1.36%)
-- 2026 Q3: actual 0.08 vs est 0.0606 (32.01%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 20.13%
@@ -142,7 +144,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-08
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $77.9bn
+- **Market cap:** $76.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.2059
