@@ -1,16 +1,49 @@
 # Finnhub Earnings Data
-Generated: 2026-12-08 06:00 UTC
-Pre-earnings window:  2026-12-08 to 2026-12-13
-Post-earnings window: 2026-12-05 to 2026-12-08
+Generated: 2026-12-09 06:00 UTC
+Pre-earnings window:  2026-12-09 to 2026-12-14
+Post-earnings window: 2026-12-06 to 2026-12-09
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
+
+## ORCL — Oracle Corporation
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-14
+- **Report timing:** AMC (after close)
+- **Sector:** Technology
+- **Market cap:** $302.2bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     1.9338
+- Revenue estimate: 21747851113
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 40
+- Hold:           6
+- Sell/Strong sell: 1
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q1: actual 1.92 vs est 1.7738 (8.24%)
+- 2026 Q4: actual 2.03 vs est 2.0018 (1.41%)
+- 2026 Q3: actual 1.79 vs est 1.7365 (3.08%)
+- 2026 Q2: actual 2.26 vs est 1.6711 (35.24%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 21.62%
+- EPS growth YoY (TTM):     49.08%
+- 52-week high:             250.25
+- 52-week low:              92.27
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
 
 ## CIEN — Ciena Corporation
 - **Mode:** PRE-EARNINGS
 - **Report date:** 2026-12-10
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $38.3bn
+- **Market cap:** $37.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     2.1299
@@ -43,7 +76,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $83.6bn
+- **Market cap:** $85.8bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     6.4551
@@ -76,7 +109,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $1480.9bn
+- **Market cap:** $1489.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.8908
@@ -109,7 +142,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-08
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $13.5bn
+- **Market cap:** $15.0bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.0827
@@ -140,15 +173,17 @@ Source: Finnhub.io
 ---
 
 ## SNPS — Synopsys, Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-08
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $76.6bn
+- **Market cap:** $80.5bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.2059
 - Revenue estimate: 2609825611
+- EPS actual:      4.42
+- Revenue actual:  2612350000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 29
@@ -157,10 +192,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 4.42 vs est 4.2059 (5.09%)
 - 2026 Q3: actual 3.91 vs est 3.7394 (4.56%)
 - 2026 Q2: actual 3.35 vs est 3.2167 (4.14%)
 - 2026 Q1: actual 3.77 vs est 3.6279 (3.92%)
-- 2025 Q4: actual 2.9 vs est 2.8331 (2.36%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 46.33%
