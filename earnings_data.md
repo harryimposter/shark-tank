@@ -1,9 +1,42 @@
 # Finnhub Earnings Data
-Generated: 2026-12-10 06:00 UTC
-Pre-earnings window:  2026-12-10 to 2026-12-15
-Post-earnings window: 2026-12-07 to 2026-12-10
+Generated: 2026-12-11 06:00 UTC
+Pre-earnings window:  2026-12-11 to 2026-12-16
+Post-earnings window: 2026-12-08 to 2026-12-11
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
+
+## JBL — Jabil Inc.
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-16
+- **Report timing:** BMO (before open)
+- **Sector:** Utilities
+- **Market cap:** $23.8bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     4.0907
+- Revenue estimate: 11029594910
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 15
+- Hold:           2
+- Sell/Strong sell: 0
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 4.4 vs est 4.109 (7.08%)
+- 2026 Q3: actual 3.16 vs est 3.1303 (0.95%)
+- 2026 Q2: actual 2.69 vs est 2.5329 (6.2%)
+- 2026 Q1: actual 2.85 vs est 2.7267 (4.52%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 20.64%
+- EPS growth YoY (TTM):     63.96%
+- 52-week high:             428.9322
+- 52-week low:              206.76
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
 
 ## HEI — HEICO Corporation
 - **Mode:** PRE-EARNINGS
@@ -43,7 +76,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $17.9bn
+- **Market cap:** $17.7bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.5292
@@ -76,7 +109,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-14
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $304.1bn
+- **Market cap:** $300.9bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.9338
@@ -109,7 +142,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-10
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $33.2bn
+- **Market cap:** $33.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     2.1299
@@ -144,7 +177,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $78.1bn
+- **Market cap:** $79.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     6.4551
@@ -165,8 +198,8 @@ Source: Finnhub.io
 - 2026 Q1: actual 6.06 vs est 5.9899 (1.17%)
 
 ### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 12.03%
-- EPS growth YoY (TTM):     11.68%
+- Revenue growth YoY (TTM): 12.09%
+- EPS growth YoY (TTM):     9.53%
 - 52-week high:             362.71
 - 52-week low:              190.12
 - Short ratio:              unavailable
@@ -179,7 +212,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-09
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $1555.8bn
+- **Market cap:** $1540.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.8908
@@ -214,7 +247,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-08
 - **Report timing:** BMO (before open)
 - **Sector:** Technology
-- **Market cap:** $13.7bn
+- **Market cap:** $13.5bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     0.0827
@@ -249,7 +282,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-08
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $85.0bn
+- **Market cap:** $84.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.2059
