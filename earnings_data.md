@@ -1,16 +1,82 @@
 # Finnhub Earnings Data
-Generated: 2026-12-11 06:00 UTC
-Pre-earnings window:  2026-12-11 to 2026-12-16
-Post-earnings window: 2026-12-08 to 2026-12-11
+Generated: 2026-12-14 06:00 UTC
+Pre-earnings window:  2026-12-14 to 2026-12-19
+Post-earnings window: 2026-12-11 to 2026-12-14
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
+
+## FDS — FactSet Research Systems Inc.
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-17
+- **Report timing:** BMO (before open)
+- **Sector:** Financials
+- **Market cap:** $10.9bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     5.0447
+- Revenue estimate: 649545604
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 4
+- Hold:           12
+- Sell/Strong sell: 11
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 4.52 vs est 4.3779 (3.25%)
+- 2026 Q3: actual 4.53 vs est 4.5014 (0.64%)
+- 2026 Q2: actual 4.46 vs est 4.4193 (0.92%)
+- 2026 Q1: actual 4.51 vs est 4.4122 (2.22%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 6.65%
+- EPS growth YoY (TTM):     -6.45%
+- 52-week high:             348
+- 52-week low:              185
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
+
+## MU — Micron Technology, Inc.
+- **Mode:** PRE-EARNINGS
+- **Report date:** 2026-12-17
+- **Report timing:** AMC (after close)
+- **Sector:** Technology
+- **Market cap:** $969.3bn
+
+### Consensus estimates (Finnhub — sourced)
+- EPS estimate:     39.3884
+- Revenue estimate: 63849053984
+
+### Analyst recommendations (Finnhub — sourced)
+- Buy/Strong buy: 52
+- Hold:           5
+- Sell/Strong sell: 0
+- Period:         2026-12-01
+
+### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 33.42 vs est 32.5625 (2.63%)
+- 2026 Q3: actual 25.11 vs est 21.4019 (17.33%)
+- 2026 Q2: actual 12.2 vs est 9.5849 (27.28%)
+- 2026 Q1: actual 4.78 vs est 4.072 (17.39%)
+
+### Growth & technicals (Finnhub — sourced)
+- Revenue growth YoY (TTM): 256.33%
+- EPS growth YoY (TTM):     878.77%
+- 52-week high:             1255
+- 52-week low:              221.69
+- Short ratio:              unavailable
+- Short interest:           unavailable
+
+---
 
 ## JBL — Jabil Inc.
 - **Mode:** PRE-EARNINGS
 - **Report date:** 2026-12-16
 - **Report timing:** BMO (before open)
 - **Sector:** Utilities
-- **Market cap:** $23.8bn
+- **Market cap:** $24.0bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.0907
@@ -43,11 +109,11 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $41.3bn
+- **Market cap:** $42.6bn
 
 ### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     1.6618
-- Revenue estimate: 1444866711
+- EPS estimate:     1.6647
+- Revenue estimate: 1446453673
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 17
@@ -76,11 +142,11 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $17.7bn
+- **Market cap:** $18.1bn
 
 ### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     3.5292
-- Revenue estimate: 845543076
+- EPS estimate:     3.5324
+- Revenue estimate: 845719230
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 9
@@ -105,15 +171,17 @@ Source: Finnhub.io
 ---
 
 ## ORCL — Oracle Corporation
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-14
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $300.9bn
+- **Market cap:** $306.6bn
 
 ### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     1.9338
-- Revenue estimate: 21747851113
+- EPS estimate:     1.9322
+- Revenue estimate: 21741804991
+- EPS actual:      2.04
+- Revenue actual:  22089000000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 40
@@ -122,191 +190,16 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q2: actual 2.04 vs est 1.9322 (5.58%)
 - 2027 Q1: actual 1.92 vs est 1.7738 (8.24%)
 - 2026 Q4: actual 2.03 vs est 2.0018 (1.41%)
 - 2026 Q3: actual 1.79 vs est 1.7365 (3.08%)
-- 2026 Q2: actual 2.26 vs est 1.6711 (35.24%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 21.62%
 - EPS growth YoY (TTM):     49.08%
 - 52-week high:             250.25
 - 52-week low:              92.27
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## CIEN — Ciena Corporation
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-10
-- **Report timing:** BMO (before open)
-- **Sector:** Technology
-- **Market cap:** $33.1bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     2.1299
-- Revenue estimate: 1794467956
-- EPS actual:      1.89
-- Revenue actual:  1797580000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 22
-- Hold:           6
-- Sell/Strong sell: 0
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2026 Q4: actual 1.89 vs est 2.1299 (-11.26%)
-- 2026 Q3: actual 2.11 vs est 1.7641 (19.61%)
-- 2026 Q2: actual 1.64 vs est 1.4891 (10.13%)
-- 2026 Q1: actual 1.35 vs est 1.1934 (13.12%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 32.57%
-- EPS growth YoY (TTM):     362.8%
-- 52-week high:             637.51
-- 52-week low:              201.7
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## ADBE — Adobe Inc
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-09
-- **Report timing:** AMC (after close)
-- **Sector:** Technology
-- **Market cap:** $79.4bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     6.4551
-- Revenue estimate: 6965492239
-- EPS actual:      6.38
-- Revenue actual:  6866000000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 15
-- Hold:           23
-- Sell/Strong sell: 7
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2026 Q4: actual 6.38 vs est 6.4551 (-1.16%)
-- 2026 Q3: actual 6.13 vs est 6.2084 (-1.26%)
-- 2026 Q2: actual 5.96 vs est 5.9385 (0.36%)
-- 2026 Q1: actual 6.06 vs est 5.9899 (1.17%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 12.09%
-- EPS growth YoY (TTM):     9.53%
-- 52-week high:             362.71
-- 52-week low:              190.12
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## AVGO — Broadcom Inc
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-09
-- **Report timing:** AMC (after close)
-- **Sector:** Technology
-- **Market cap:** $1540.3bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     3.8908
-- Revenue estimate: 35587977826
-- EPS actual:      3.91
-- Revenue actual:  35442000000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 53
-- Hold:           4
-- Sell/Strong sell: 0
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2026 Q4: actual 3.91 vs est 3.8908 (0.49%)
-- 2026 Q3: actual 3.32 vs est 3.3013 (0.57%)
-- 2026 Q2: actual 2.44 vs est 2.4458 (-0.24%)
-- 2026 Q1: actual 2.05 vs est 2.068 (-0.87%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 48.69%
-- EPS growth YoY (TTM):     100.1%
-- 52-week high:             495
-- 52-week low:              278
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## SAIL — SailPoint, Inc.
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-08
-- **Report timing:** BMO (before open)
-- **Sector:** Technology
-- **Market cap:** $13.5bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     0.0827
-- Revenue estimate: 334925241
-- EPS actual:      0.08
-- Revenue actual:  328550000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 26
-- Hold:           7
-- Sell/Strong sell: 1
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2027 Q3: actual 0.08 vs est 0.0827 (-3.26%)
-- 2027 Q2: actual 0.09 vs est 0.0812 (10.84%)
-- 2027 Q1: actual 0.05 vs est 0.0451 (10.86%)
-- 2026 Q4: actual 0.08 vs est 0.0811 (-1.36%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 19.2%
-- EPS growth YoY (TTM):     unavailable%
-- 52-week high:             27.86
-- 52-week low:              10.3
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## SNPS — Synopsys, Inc.
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-08
-- **Report timing:** AMC (after close)
-- **Sector:** Technology
-- **Market cap:** $84.3bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     4.2059
-- Revenue estimate: 2609825611
-- EPS actual:      4.42
-- Revenue actual:  2612350000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 29
-- Hold:           2
-- Sell/Strong sell: 0
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2026 Q4: actual 4.42 vs est 4.2059 (5.09%)
-- 2026 Q3: actual 3.91 vs est 3.7394 (4.56%)
-- 2026 Q2: actual 3.35 vs est 3.2167 (4.14%)
-- 2026 Q1: actual 3.77 vs est 3.6279 (3.92%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 38.56%
-- EPS growth YoY (TTM):     -48.56%
-- 52-week high:             539.48
-- 52-week low:              362.55
 - Short ratio:              unavailable
 - Short interest:           unavailable
 
