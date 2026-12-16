@@ -72,7 +72,7 @@ Source: Finnhub.io
 ---
 
 ## JBL — Jabil Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-16
 - **Report timing:** BMO (before open)
 - **Sector:** Utilities
@@ -81,6 +81,8 @@ Source: Finnhub.io
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.0907
 - Revenue estimate: 11029594910
+- EPS actual:      4.96
+- Revenue actual:  12546000000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 15
@@ -89,10 +91,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q1: actual 4.96 vs est 4.0907 (21.25%)
 - 2026 Q4: actual 4.4 vs est 4.109 (7.08%)
 - 2026 Q3: actual 3.16 vs est 3.1303 (0.95%)
 - 2026 Q2: actual 2.69 vs est 2.5329 (6.2%)
-- 2026 Q1: actual 2.85 vs est 2.7267 (4.52%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 20.64%
