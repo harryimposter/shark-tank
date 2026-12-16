@@ -1,7 +1,7 @@
 # Finnhub Earnings Data
-Generated: 2026-12-14 06:00 UTC
-Pre-earnings window:  2026-12-14 to 2026-12-19
-Post-earnings window: 2026-12-11 to 2026-12-14
+Generated: 2026-12-16 06:00 UTC
+Pre-earnings window:  2026-12-16 to 2026-12-21
+Post-earnings window: 2026-12-13 to 2026-12-16
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
 
@@ -10,7 +10,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-17
 - **Report timing:** BMO (before open)
 - **Sector:** Financials
-- **Market cap:** $10.9bn
+- **Market cap:** $10.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     5.0447
@@ -43,7 +43,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-17
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $969.3bn
+- **Market cap:** $952.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     39.3884
@@ -76,7 +76,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-16
 - **Report timing:** BMO (before open)
 - **Sector:** Utilities
-- **Market cap:** $24.0bn
+- **Market cap:** $24.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.0907
@@ -105,15 +105,17 @@ Source: Finnhub.io
 ---
 
 ## HEI — HEICO Corporation
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $42.6bn
+- **Market cap:** $41.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.6647
 - Revenue estimate: 1446453673
+- EPS actual:      1.77
+- Revenue actual:  1459140000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 17
@@ -122,10 +124,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 1.77 vs est 1.6647 (6.33%)
 - 2026 Q3: actual 1.67 vs est 1.5283 (9.27%)
 - 2026 Q2: actual 1.66 vs est 1.3463 (23.3%)
 - 2026 Q1: actual 1.35 vs est 1.2913 (4.55%)
-- 2025 Q4: actual 1.33 vs est 1.2291 (8.21%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 20.69%
@@ -138,15 +140,17 @@ Source: Finnhub.io
 ---
 
 ## NDSN — Nordson Corporation
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $18.1bn
+- **Market cap:** $17.8bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.5324
 - Revenue estimate: 845719230
+- EPS actual:      3.52
+- Revenue actual:  848120000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 9
@@ -155,16 +159,16 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2026 Q4: actual 3.52 vs est 3.5324 (-0.35%)
 - 2026 Q3: actual 3.25 vs est 3.1657 (2.66%)
 - 2026 Q2: actual 2.86 vs est 2.8752 (-0.53%)
 - 2026 Q1: actual 2.37 vs est 2.4233 (-2.2%)
-- 2025 Q4: actual 3.03 vs est 2.9869 (1.44%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 7.02%
 - EPS growth YoY (TTM):     24.24%
 - 52-week high:             340.68
-- 52-week low:              231.39
+- 52-week low:              232.1
 - Short ratio:              unavailable
 - Short interest:           unavailable
 
@@ -175,7 +179,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-14
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $306.6bn
+- **Market cap:** $344.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.9322
