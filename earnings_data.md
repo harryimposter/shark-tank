@@ -1,7 +1,7 @@
 # Finnhub Earnings Data
-Generated: 2026-12-16 06:00 UTC
-Pre-earnings window:  2026-12-16 to 2026-12-21
-Post-earnings window: 2026-12-13 to 2026-12-16
+Generated: 2026-12-17 06:00 UTC
+Pre-earnings window:  2026-12-17 to 2026-12-22
+Post-earnings window: 2026-12-14 to 2026-12-17
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
 
@@ -10,7 +10,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-17
 - **Report timing:** BMO (before open)
 - **Sector:** Financials
-- **Market cap:** $10.3bn
+- **Market cap:** $10.7bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     5.0447
@@ -43,7 +43,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-17
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $952.1bn
+- **Market cap:** $1027.0bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     39.3884
@@ -76,7 +76,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-16
 - **Report timing:** BMO (before open)
 - **Sector:** Utilities
-- **Market cap:** $24.4bn
+- **Market cap:** $29.5bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.0907
@@ -111,7 +111,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $41.6bn
+- **Market cap:** $39.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.6647
@@ -146,7 +146,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $17.8bn
+- **Market cap:** $18.1bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.5324
@@ -170,7 +170,7 @@ Source: Finnhub.io
 - Revenue growth YoY (TTM): 7.02%
 - EPS growth YoY (TTM):     24.24%
 - 52-week high:             340.68
-- 52-week low:              232.1
+- 52-week low:              234.6
 - Short ratio:              unavailable
 - Short interest:           unavailable
 
@@ -181,7 +181,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-14
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $344.4bn
+- **Market cap:** $357.5bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.9322
@@ -202,8 +202,8 @@ Source: Finnhub.io
 - 2026 Q3: actual 1.79 vs est 1.7365 (3.08%)
 
 ### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 21.62%
-- EPS growth YoY (TTM):     49.08%
+- Revenue growth YoY (TTM): 27.52%
+- EPS growth YoY (TTM):     11.22%
 - 52-week high:             250.25
 - 52-week low:              92.27
 - Short ratio:              unavailable
