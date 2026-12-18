@@ -1,20 +1,22 @@
 # Finnhub Earnings Data
-Generated: 2026-12-17 06:00 UTC
-Pre-earnings window:  2026-12-17 to 2026-12-22
-Post-earnings window: 2026-12-14 to 2026-12-17
+Generated: 2026-12-18 06:00 UTC
+Pre-earnings window:  2026-12-18 to 2026-12-23
+Post-earnings window: 2026-12-15 to 2026-12-18
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
 
 ## FDS — FactSet Research Systems Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-17
 - **Report timing:** BMO (before open)
 - **Sector:** Financials
-- **Market cap:** $10.7bn
+- **Market cap:** $10.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     5.0447
 - Revenue estimate: 649545604
+- EPS actual:      5.25
+- Revenue actual:  643760000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 4
@@ -23,10 +25,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q1: actual 5.25 vs est 5.0447 (4.07%)
 - 2026 Q4: actual 4.52 vs est 4.3779 (3.25%)
 - 2026 Q3: actual 4.53 vs est 4.5014 (0.64%)
 - 2026 Q2: actual 4.46 vs est 4.4193 (0.92%)
-- 2026 Q1: actual 4.51 vs est 4.4122 (2.22%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 6.65%
@@ -39,15 +41,17 @@ Source: Finnhub.io
 ---
 
 ## MU — Micron Technology, Inc.
-- **Mode:** PRE-EARNINGS
+- **Mode:** POST-EARNINGS
 - **Report date:** 2026-12-17
 - **Report timing:** AMC (after close)
 - **Sector:** Technology
-- **Market cap:** $1027.0bn
+- **Market cap:** $1101.4bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     39.3884
 - Revenue estimate: 63849053984
+- EPS actual:      39.93
+- Revenue actual:  63613000000
 
 ### Analyst recommendations (Finnhub — sourced)
 - Buy/Strong buy: 52
@@ -56,10 +60,10 @@ Source: Finnhub.io
 - Period:         2026-12-01
 
 ### Earnings surprise history — last 4 quarters (Finnhub — sourced)
+- 2027 Q1: actual 39.93 vs est 39.3884 (1.38%)
 - 2026 Q4: actual 33.42 vs est 32.5625 (2.63%)
 - 2026 Q3: actual 25.11 vs est 21.4019 (17.33%)
 - 2026 Q2: actual 12.2 vs est 9.5849 (27.28%)
-- 2026 Q1: actual 4.78 vs est 4.072 (17.39%)
 
 ### Growth & technicals (Finnhub — sourced)
 - Revenue growth YoY (TTM): 256.33%
@@ -76,7 +80,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-16
 - **Report timing:** BMO (before open)
 - **Sector:** Utilities
-- **Market cap:** $29.5bn
+- **Market cap:** $31.6bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     4.0907
@@ -111,7 +115,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $39.1bn
+- **Market cap:** $40.3bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     1.6647
@@ -146,7 +150,7 @@ Source: Finnhub.io
 - **Report date:** 2026-12-15
 - **Report timing:** AMC (after close)
 - **Sector:** Industrials
-- **Market cap:** $18.1bn
+- **Market cap:** $17.7bn
 
 ### Consensus estimates (Finnhub — sourced)
 - EPS estimate:     3.5324
@@ -170,42 +174,7 @@ Source: Finnhub.io
 - Revenue growth YoY (TTM): 7.02%
 - EPS growth YoY (TTM):     24.24%
 - 52-week high:             340.68
-- 52-week low:              234.6
-- Short ratio:              unavailable
-- Short interest:           unavailable
-
----
-
-## ORCL — Oracle Corporation
-- **Mode:** POST-EARNINGS
-- **Report date:** 2026-12-14
-- **Report timing:** AMC (after close)
-- **Sector:** Technology
-- **Market cap:** $357.5bn
-
-### Consensus estimates (Finnhub — sourced)
-- EPS estimate:     1.9322
-- Revenue estimate: 21741804991
-- EPS actual:      2.04
-- Revenue actual:  22089000000
-
-### Analyst recommendations (Finnhub — sourced)
-- Buy/Strong buy: 40
-- Hold:           6
-- Sell/Strong sell: 1
-- Period:         2026-12-01
-
-### Earnings surprise history — last 4 quarters (Finnhub — sourced)
-- 2027 Q2: actual 2.04 vs est 1.9322 (5.58%)
-- 2027 Q1: actual 1.92 vs est 1.7738 (8.24%)
-- 2026 Q4: actual 2.03 vs est 2.0018 (1.41%)
-- 2026 Q3: actual 1.79 vs est 1.7365 (3.08%)
-
-### Growth & technicals (Finnhub — sourced)
-- Revenue growth YoY (TTM): 27.52%
-- EPS growth YoY (TTM):     11.22%
-- 52-week high:             250.25
-- 52-week low:              92.27
+- 52-week low:              235.06
 - Short ratio:              unavailable
 - Short interest:           unavailable
 
