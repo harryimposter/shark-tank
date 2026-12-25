@@ -1,7 +1,7 @@
 # Finnhub Earnings Data
-Generated: 2026-12-24 06:00 UTC
-Pre-earnings window:  2026-12-24 to 2026-12-29
-Post-earnings window: 2026-12-21 to 2026-12-24
+Generated: 2026-12-25 06:00 UTC
+Pre-earnings window:  2026-12-25 to 2026-12-30
+Post-earnings window: 2026-12-22 to 2026-12-25
 Universe: large cap (>$10bn) · US + Korea · Tech / Financials / Industrials / Utilities
 Source: Finnhub.io
 
