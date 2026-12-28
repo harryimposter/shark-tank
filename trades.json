@@ -1079,6 +1079,12 @@
           "level": 0.173,
           "pnl_pct": 15.33,
           "status": "open"
+        },
+        {
+          "date": "2026-12-28",
+          "level": 0.173,
+          "pnl_pct": 15.33,
+          "status": "open"
         }
       ]
     }
